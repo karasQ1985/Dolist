@@ -168,7 +168,7 @@ class ChecklistApp(QMainWindow):
     
     def update_window_title(self):
         """根据文件保存状态更新窗口标题"""
-        base_title = '清单确认小程序'
+        base_title = 'Dolist_1.0'
         if self.filename is None:
             # 文件未命名时显示"未命名"
             title = f'{base_title} - 未命名'
