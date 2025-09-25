@@ -11,7 +11,14 @@ class ChecklistApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Dolist_1.0")
-        self.root.geometry("900x600")
+        self.root.geometry("800x500")  # 调整窗口大小为更紧凑的尺寸
+        
+        # 设置窗口图标为32像素大小的图标
+        try:
+            icon_path = os.path.join("ICON", "LOGO32x32.ico")
+            self.root.iconbitmap(icon_path)
+        except Exception as e:
+            print(f"设置图标失败: {e}")
         
         # 初始化核心组件
         self.checklist_manager = ChecklistManager()
