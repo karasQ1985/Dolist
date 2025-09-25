@@ -7,7 +7,7 @@ from PySide6.QtWidgets import (
     QTextEdit, QMessageBox, QHeaderView, QAbstractItemView, QFileDialog,
     QMenuBar, QMenu, QComboBox, QDateEdit, QLineEdit
 )
-from PySide6.QtGui import QAction
+from PySide6.QtGui import QAction, QIcon
 from PySide6.QtCore import Qt, QDate
 
 class ChecklistApp(QMainWindow):
@@ -15,8 +15,13 @@ class ChecklistApp(QMainWindow):
         super().__init__()
         
         # 设置窗口标题和大小
-        self.setWindowTitle('清单确认小程序')
+        self.setWindowTitle('Dolist_1.0')
         self.resize(800, 600)
+        
+        # 加载并设置窗口图标
+        icon_path = os.path.join(os.path.dirname(__file__), 'ICON', 'LOGO.ico')
+        if os.path.exists(icon_path):
+            self.setWindowIcon(QIcon(icon_path))
         
         # 初始化数据
         self.checklist_data = []
