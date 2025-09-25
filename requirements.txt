@@ -1,1 +1,1 @@
-PySide6==6.9.2
+# 当前项目使用Python标准库tkinter，无需额外安装依赖
